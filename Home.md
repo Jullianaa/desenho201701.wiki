@@ -1,0 +1,19 @@
+Welcome to the nomeDaAplicação wiki!
+Nome da Aplicação
+
+Descrição
+
+## Equipe 
+
+|Nome|GitHub|
+|----|------|
+|Gabriel Dias Viana|[@GabrielXYZViana](https://github.com/GabrielXYZViana)|
+|Indiara|[@](https://github.com)|
+|Julliana Almeida|[@Jullianaa](https://github.com/Jullianaa)|
+|Lucas Rufino Travassos|[@lucaslrt](https://github.com/lucaslrt)|
+|Matheus de Oliveira Silva|[@MFire30](https://github.com/MFire30)|
+|Matheus Henrique Sousa Costa|[@matheusherique](https://github.com/matheusherique)|
+|Ramon Silva Sales|[@ramonsales](https://github.com/ramonsales)|
+|Stefânia Bezerra da Silva|[@stebezs](https://github.com/stebezs)|
+||[@Thiagotrfm](https://github.com/Thiagotrfm)|
+
