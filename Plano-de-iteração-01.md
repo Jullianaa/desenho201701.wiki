@@ -5,3 +5,35 @@
 ## 2. Plano da Iteração
 
 ### 2.1. Atividades da Iteração
+
+## 3. Recursos
+
+### 3.1. Recursos Humanos
+
+|Nome|Função|
+|----|------|
+|Julliana Almeida|Desenvolvedor e Gerente do Projeto|
+
+
+### 3.2. Recursos Materiais
+
+|Recurso|Utilização|
+|-------|----------|
+|4 Computadores com no mínimo 2GB de RAM e 2GB de espaço livre no disco rígido| Utilizado para desenvolvimento do aplicativo, artefatos do projeto e gerenciamento do mesmo |
+| Internet | Utilizada para acesso remoto ao código-fonte, artefatos na nuvem e realização de pesquisas |
+
+## 4. Casos de Uso
+
+Nesta iteração será implementado o caso de uso xxxxx.
+
+## 5. Critérios de Avaliação
+
+* Conclusão de todas as atividades planejadas para a iteração
+
+* Aprovação dos artefatos por toda a equipe
+
+* Aprovação da implementação do caso de uso xxxxxxxxx por toda equipe
+
+## 6. Planejamento da Próxima Iteração
+
+* Implementar casos de uso: . 
