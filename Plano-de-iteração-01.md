@@ -16,7 +16,7 @@
 
 * **Diagrama de sequência:** Será desenvolvido o Diagrama de Sequência do Sistema, o qual descreve a interação entre os atores e o sistema, organizados em ordem cronológica.
 
-* **Especificação suplementar:**A especificação suplementar tem o intuito de documentar os requisitos não funcionais do sistema. 
+* **Especificação suplementar:** A especificação suplementar tem o intuito de documentar os requisitos não funcionais do sistema. 
 
 * **Fazer guia de estilo:** Esse documento tem o objetivo de estabelecer um conjunto de regras para padronizar o estilo de programação dos integrantes da equipe e tornar o projeto mais elegante.
 
