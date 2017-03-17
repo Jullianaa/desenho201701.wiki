@@ -6,10 +6,23 @@
 
 ### 2.1. Atividades da Iteração
 
+* **Documento de Visão:**  Será desenvolvido o Documento de Visão, o qual apresenta uma visão geral sobre o produto, seus usuários e envolvidos.
+
+* **Documento de Arquitetura:**  Esse documento inclui, nesta versão, o Diagrama de Caso de Uso, Diagrama de Classe e Diagrama de Pacotes.
+
+* **Regras de negócio:**  Serão documentadas as regras de negócio, sendo estas leis e regulamentos impostos ao negócio.
+
+* **Modelo de domínio:** Será desenvolvido o Modelo de Domínio, que consiste em um modelo de objeto de negócios, ilustrando as entidades, atributos e relacionamentos necessários na construção do produto.
+
+* **Diagrama de sequência:** Será desenvolvido o Diagrama de Sequência do Sistema, o qual descreve a interação entre os atores e o sistema, organizados em ordem cronológica.
+
+* **Especificação suplementar:**A especificação suplementar tem o intuito de documentar os requisitos não funcionais do sistema. 
+
+* **Fazer guia de estilo:** Esse documento tem o objetivo de estabelecer um conjunto de regras para padronizar o estilo de programação dos integrantes da equipe e tornar o projeto mais elegante.
+
 ## 3. Recursos
 
-### 3.1. Recursos Humanos
-
+### 3.1. Recursos 
 |Nome|Função|
 |----|------|
 |Julliana Almeida|Desenvolvedor e Gerente do Projeto|
