@@ -15,5 +15,6 @@ Descrição
 |Matheus Henrique Sousa Costa|[@matheusherique](https://github.com/matheusherique)|
 |Ramon Silva Sales|[@ramonsales](https://github.com/ramonsales)|
 |Stefânia Bezerra da Silva|[@stebezs](https://github.com/stebezs)|
-||[@Thiagotrfm](https://github.com/Thiagotrfm)|
+|Thiago Rafael Felix Moreira|[@Thiagotrfm](https://github.com/Thiagotrfm)|
+
 
