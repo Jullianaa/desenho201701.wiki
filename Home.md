@@ -9,7 +9,7 @@ Descrição
 |----|------|
 |Gabriel Dias Viana|[@GabrielXYZViana](https://github.com/GabrielXYZViana)|
 |Indiara|[@](https://github.com)|
-|Julliana Almeida|[@Jullianaa](https://github.com/Jullianaa)|
+|Julliana do Couto Almeida|[@Jullianaa](https://github.com/Jullianaa)|
 |Lucas Rufino Travassos|[@lucaslrt](https://github.com/lucaslrt)|
 |Matheus de Oliveira Silva|[@MFire30](https://github.com/MFire30)|
 |Matheus Henrique Sousa Costa|[@matheusherique](https://github.com/matheusherique)|
