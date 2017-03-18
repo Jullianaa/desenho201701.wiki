@@ -4,9 +4,9 @@ O propósito deste documento é estabelecer uma visão geral sobre o sistema #Eu
 Esse documento define em alto nível as necessidades dos usuários, os principais envolvidos no projeto e as características gerais do sistema que são necessárias para os usuários.
 
 ## 1.2. Visão geral da solução
-|Problema x|Solução|
-|----|------|
-|O problema da|xxx|
-|**Afeta**|xxx|
-|**Cujo impacto é**|xxx|
-|**Uma boa solução seria**|xxx|
+
+|**O problema da**|**xxx**|
+|-----------|----|
+|**Afeta**|**xxx**|
+|**Cujo impacto é**|**xxx**|
+|**Uma boa solução seria**|**xxx**|
