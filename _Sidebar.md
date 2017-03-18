@@ -1,7 +1,7 @@
 >**Requisitos**
 >> [Documento de visão](https://github.com/Jullianaa/desenho201701/wiki/Documento-de-Vis%C3%A3o)
->> [Glossário](https://github.com/Jullianaa/desenho201701/wiki/Gloss%C3%A1rio)
 
+>> [Glossário](https://github.com/Jullianaa/desenho201701/wiki/Gloss%C3%A1rio)
 
 >> [Especificação suplementar](https://github.com/Jullianaa/desenho201701/wiki/Especifica%C3%A7%C3%A3o-suplementar)
 
