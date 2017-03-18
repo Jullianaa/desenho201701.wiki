@@ -11,19 +11,19 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 |O problema de  |Ter muitos alunos com dificuldades em fazer o gerenciamento de suas atividades acadêmicas ao decorre do semestre, como esquecer datas importantes ou ficar desorientado em relação às suas notas|
 -----|--------|
-|Afeta| tanto com pessoas que acabaram de ingressar à faculdade, quando de pessoas mais experientes|
+|Afeta| tanto as pessoas que acabaram de ingressar à faculdade, quando as pessoas mais experientes|
 |Cujo impacto é|abaixar o rendimento acadêmico causado pela falta de organização ao longo do semestre|
 |Uma boa solução seria|Um aplicativo prático que o auxilie a gerenciar o seu semestre|
 
 ### 2. Descrição do Usuário
-Como o aplicativo traz informações acadêmicas da Univerdidade de Brasília, os usuários serão estudantes universitários.
+Como o aplicativo traz informações acadêmicas da Universidade de Brasília, os usuários serão estudantes universitários.
  
 #### 2.1. Usuário
 |Tipo|Descrição/ Responsabilidades|
 |-----------|----|
-|Estudante que falta aulas|Estudante que pretende gerênciar quantas faltas possui em cada disciplina.|
-|Estudante esquecido|Estudante que não lembra a data das provas, busca um app para alertá-lo.|
-|Estudante com dificuldades|Estudante que busca horários de monitoria nas discuplinas cadastradas. |
+|Estudante que falta aulas|Estudante que pretende gerenciar quantas faltas possui em cada disciplina.|
+|Estudante esquecido|Estudante que não lembra a data das provas, busca um aplicativo para alertá-lo.|
+|Estudante com dificuldades|Estudante que busca horários de monitoria nas disciplinas cadastradas. |
 
 #### 2.2. Principais necessidades do usuário
 |Necessidade|Problema| solução Atual|Solução proposta|
