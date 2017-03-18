@@ -14,4 +14,4 @@ e que qualquer pessoa possa entender do que se trata.
 O documento está organizado em subseções, onde cada subseção é um termo. Para cada termo é dada a definição e outras informações, a depender do termo.
 
 #### 2. Definições
-## AUP - Processo Unificado Ágil
+ **AUP** - Processo Unificado Ágil
