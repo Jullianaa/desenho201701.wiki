@@ -40,5 +40,11 @@ Como o aplicativo traz informações acadêmicas da Univerdidade de Brasília, o
 |**Que**|**xxx**|
 |**O**|**xxx**|
 |**Que**|**xxx**|
-|**Ao contrario **|**xxx**|
+|**Ao contrario**|**xxx**|
 |**Nosso produto**|**xxx**|
+
+## 3.3. Recursos do produto
+O aplicativo NomeDoAPP fornece as seguintes funcionalidades ao usuário:
+
+
+# 4. Referências:
