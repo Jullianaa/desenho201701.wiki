@@ -5,4 +5,7 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 ## 1.2. Visão geral da solução
 |O problema da|xxx|
-|Cujo impacto é|xxx|
+|----|------|
+|**Afeta**|xxx|
+|**Cujo impacto é**|xxx|
+|**Uma boa solução seria**|xxx|
