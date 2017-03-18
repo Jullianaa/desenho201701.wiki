@@ -1,6 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 18/03/2017|1.0|Criação do documento|Julliana Almeida|
+18/03/2017|1.1|Visão geral da solução|Thiago Felix|
 ### Introdução
 O propósito deste documento é estabelecer uma visão geral sobre o sistema nomeDoApp, definindo suas necessidades e características gerais, baseadas nas necessidades dos usuários finais, suas causas e como o sistema as solucionará. 
 #### 1.1. Objetivos
@@ -8,11 +9,11 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 #### 1.2. Visão geral da solução
 
-|**Muitos alunos**|**têm dificuldades em fazer o gerenciamento de suas atividades acadêmicas ao decorrer do semestre, como esquecer datas importantes ou ficar desorientado em relação às suas notas**|
+|**Muitos alunos**|têm dificuldades em fazer o gerenciamento de suas atividades acadêmicas ao decorrer do semestre, como esquecer datas importantes ou ficar desorientado em relação às suas notas|
 |-----------|----|
-|**Isso pode ocorrer**|**tanto com pessoas que acabaram de ingressar à faculdade, quando de pessoas mais experientes**|
-|**O que pode**|**atrapalhá-los na sua organização e rendimento acadêmico**|
-|**Uma boa solução seria**|**Um aplicativo prático que o auxilie a gerenciar o seu semestre**|
+|**Isso pode ocorrer**|tanto com pessoas que acabaram de ingressar à faculdade, quando de pessoas mais experientes|
+|**O que pode**|atrapalhá-los na sua organização e rendimento acadêmico**|
+|**Uma boa solução seria|Um aplicativo prático que o auxilie a gerenciar o seu semestre|
 
 ### 2. Descrição do Usuário
 Como o aplicativo traz informações acadêmicas da Univerdidade de Brasília, os usuários serão estudantes universitários.
