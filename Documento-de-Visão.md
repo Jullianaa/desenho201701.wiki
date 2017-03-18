@@ -8,9 +8,9 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 #### 1.2. Visão geral da solução
 
-|**O problema da**|**xxx**|
+|**O problema da**|**não conseguir gerenciar o semestre **|
 |-----------|----|
-|**Afeta**|**xxx**|
+|**Afeta**|****|
 |**Cujo impacto é**|**xxx**|
 |**Uma boa solução seria**|**xxx**|
 
