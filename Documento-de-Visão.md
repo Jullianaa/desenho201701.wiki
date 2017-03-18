@@ -9,7 +9,8 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 #### 1.2. Visão geral da solução
 
-|O problema de  |Ter muitos alunos com dificuldades em fazer o gerenciamento de suas atividades acadêmicas ao decorrer do semestre, como esquecer datas importantes ou ficar desorientado em relação às suas notas|
+|O problema de  |Ter muitos alunos com dificuldades em fazer o gerenciamento de suas atividades acadêmicas ao decorre do semestre, como esquecer datas importantes ou ficar desorientado em relação às suas notas|
+-----|--------|
 |Afeta| tanto com pessoas que acabaram de ingressar à faculdade, quando de pessoas mais experientes|
 |Cujo impacto é|abaixar o rendimento acadêmico causado pela falta de organização ao longo do semestre|
 |Uma boa solução seria|Um aplicativo prático que o auxilie a gerenciar o seu semestre|
