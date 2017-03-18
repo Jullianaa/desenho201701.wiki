@@ -30,7 +30,7 @@ Como o aplicativo traz informações acadêmicas da Univerdidade de Brasília, o
 ## 2.4. Alternativas e competições
 
 
-#3. Visão geral do produto
+# 3. Visão geral do produto
 
 ## 3.1. Perspectiva do produto
 
