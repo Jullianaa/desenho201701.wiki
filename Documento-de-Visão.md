@@ -1,5 +1,5 @@
 # Introdução
-O propósito deste documento é estabelecer uma visão geral sobre o sistema #EuVou, definindo suas necessidades e características gerais, baseadas nas necessidades dos usuários finais, suas causas e como o sistema as solucionará. 
+O propósito deste documento é estabelecer uma visão geral sobre o sistema nomeDoApp, definindo suas necessidades e características gerais, baseadas nas necessidades dos usuários finais, suas causas e como o sistema as solucionará. 
 ## 1.1. Objetivos
 Esse documento define em alto nível as necessidades dos usuários, os principais envolvidos no projeto e as características gerais do sistema que são necessárias para os usuários.
 
@@ -10,3 +10,17 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 |**Afeta**|**xxx**|
 |**Cujo impacto é**|**xxx**|
 |**Uma boa solução seria**|**xxx**|
+
+# 2. Descrição do Usuário
+Como o aplicativo traz informações acadêmicas da Univerdidade de Brasília, os usuários serão estudantes universitários.
+
+## 2.1. Usuário
+|Tipo|Descrição/ Responsabilidades|
+|-----------|----|
+|Estudante que falta aulas|Estudante que pretende gerênciar quantas faltas possui em cada disciplina.|
+|Estudante esquecido|Estudante que não lembra a data das provas, busca um app para alertá-lo.|
+|Estudante com dificuldades|Estudante que busca horários de monitoria nas discuplinas cadastradas. |
+
+## 2.2. Principais necessidades do usuário
+|Necessidade|Problema| solução Atual|Solução proposta|
+|-----------|----|----|-----|
