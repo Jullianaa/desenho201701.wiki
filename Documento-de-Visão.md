@@ -1,3 +1,6 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+18/03/2017|1.0|Criação do documento|Julliana Almeida|
 # Introdução
 O propósito deste documento é estabelecer uma visão geral sobre o sistema nomeDoApp, definindo suas necessidades e características gerais, baseadas nas necessidades dos usuários finais, suas causas e como o sistema as solucionará. 
 ## 1.1. Objetivos
