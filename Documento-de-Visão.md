@@ -24,3 +24,21 @@ Como o aplicativo traz informações acadêmicas da Univerdidade de Brasília, o
 ## 2.2. Principais necessidades do usuário
 |Necessidade|Problema| solução Atual|Solução proposta|
 |-----------|----|----|-----|
+
+## 2.3. Ambiente do Usuário
+
+## 2.4. Alternativas e competições
+
+
+#3. Visão geral do produto
+
+## 3.1. Perspectiva do produto
+
+## 3.2. Declaração de posição do produto
+|**Para**|**xxx**|
+|-----------|----|
+|**Que**|**xxx**|
+|**O**|**xxx**|
+|**Que**|**xxx**|
+|**Ao contrario **|**xxx**|
+|**Nosso produto**|**xxx**|
