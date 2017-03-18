@@ -7,6 +7,7 @@
 #### 1.1 Finalidade  
 <p align = "justify" > A especificação suplementar tem o intuito de documentar os requisitos não funcionais do sistema, como requisitos de usabilidade, confiabilidade, desempenho e suportabilidade.  
 </p>
+
 #### 1.2 Escopo  
 <p align = "justify"> Este documento está relacionado ao projeto nomeAPP, ele tem com objetivo ser um aplicativo mobile para estudantes compartilharem conhecimentos.</p>
 
