@@ -47,7 +47,7 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 #### 3.2. Resumo dos Usuários
 |Nome|Descrição|
 |-----------|----|
-|Estudante|Estudante que pretende gerenciar quantas faltas possui em cada disciplina.|
+|Estudantes|Estudante de Engenharias do _campus_ Faculdade do Gama (Universidade de Brasília) que pretende gerenciar os acontecimentos acadêmicos durante o semestre.|
 
 #### 3.3. Ambiente dos Usuários
 
