@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor
 18/03/2017|1.0|Criação do documento|Julliana Almeida|
 18/03/2017|1.1|Visão geral da solução|Thiago Felix|
 20/03/2017|1.2|Inclusão de outros tópicos|Stefânia Bezerra|
+20/03/2017|1.3|Resumo dos Envolvidos|Thiago Felix|
 ### 1. Introdução
 O propósito deste documento é estabelecer uma visão geral sobre o sistema nomeDoApp, definindo suas necessidades e características gerais, baseadas nas necessidades dos usuários finais, suas causas e como o sistema as solucionará. 
 #### 1.1. Finalidade
@@ -47,7 +48,7 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 #### 3.2. Resumo dos Usuários
 |Nome|Descrição|
 |-----------|----|
-|Estudantes|Estudante de Engenharias do _campus_ Faculdade do Gama (Universidade de Brasília) que pretende gerenciar os acontecimentos acadêmicos durante o semestre.|
+|Alunos da Faculdade do Gama|Estudantes de Engenharias do _campus_ Faculdade do Gama (Universidade de Brasília) que pretendem gerenciar os acontecimentos acadêmicos durante o semestre.|
 
 #### 3.3. Ambiente dos Usuários
 
