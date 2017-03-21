@@ -36,7 +36,7 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 |**Ao contrario**|**xxx**|
 |**Nosso produto**|**xxx**| 
 
-### 3. Descrição de Usuários e _Stakeholders_
+### 3. Descrição dos _Stakeholders_
 #### 3.1. Resumo dos Envolvidos 
 |Nome|Descrição|Responsabilidades|
 |-----------|----|----|
@@ -60,7 +60,7 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 |Tipo|xxx|
 |Responsabilidades|Desempenhar os papéis de gerenciamento de projeto de _software_ e desenvolvimento de _software_|
 |Critérios de Sucesso|Apresentação de um produto que satisfaça todos os requisitos pré-estabelecidos para a entrega|
-|Envolvimento|Alto|
+|Envolvimento|Altíssimo|
 
 ###### 3.4.2  _Coaches_
 |Representantes|Arthur Temporim, Rafael Akiyoshi|
@@ -69,7 +69,7 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 |Tipo|xxx|
 |Responsabilidades|Prestar assistência aos alunos durante o processo de desenvolvimento de _software_, previnindo-os de erros ou falhas|
 |Critérios de Sucesso|xxx|
-|Envolvimento|Médio-Alto|
+|Envolvimento|Alto|
 
 ###### 3.4.3  Professor
 |Representantes|Milene Serrno|
@@ -78,7 +78,7 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 |Tipo|xxx|
 |Responsabilidades|xxx|
 |Critérios de Sucesso|xxx|
-|Envolvimento|xxx|
+|Envolvimento|Alto|
 
 #### 3.5. Perfis dos Usuários
 ###### 3.5.1 Estudantes
@@ -86,11 +86,11 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 -----|--------|
 |Descrição|Alunos que queiram gerenciar suas atividades acadêmicas de maneira mais organizada.|
 |Tipo|xxx|
-|Responsabilidades|Usuário final do aplicativo, dar _feedbacks_ sempre que possível|
-|Critérios de Sucesso|Satisfação do usuário ao utulizar o aplicativo|
+|Responsabilidades|Utilizar o aplicativo e dar _feedbacks_ sempre que possível|
+|Critérios de Sucesso|Satisfação do usuário ao utilizar o aplicativo|
 
 #### 3.6. Principais necessidades do usuário
-|Necessidade|Problema| solução Atual|Solução proposta|
+|Necessidade|Problema|Solução Atual|Solução proposta|
 |-----------|----|----|-----|
 |**Para**|**xxx**|**xxx**|
 
