@@ -54,13 +54,13 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 #### 3.4. Perfil dos Envolvidos
 ###### 3.4.1  Equipe de Desenho de _Software_
-|Representantes|xxx|
+|Representantes|Gabriel Viana, Indiara Duarte, Julliana Almeida, Lucas Rufino, Matheus Costa, Matheus Oliveira, Ramon Sales, Stefânia Bezerra e Thiago Felix|
 -----|--------|
-|Descrição| xxx|
+|Descrição|Os alunos da disciplina Desenho de _Software_ irão gerenciar o projeto de desenvolvimento da aplicação nomeDoApp|
 |Tipo|xxx|
-|Responsabilidades|xxx|
-|Critérios de Sucesso|xxx|
-|Envolvimento|xxx|
+|Responsabilidades|Desempenhar os papéis de: gerenciamento de projeto de _software_ e desenvolvimento de _software_|
+|Critérios de Sucesso|Apresentação de um produto que satisfaça todos os requisitos pré-estabelecidos para a entrega|
+|Envolvimento|Alto|
 
 ###### 3.4.2  _Coaches_
 |Representantes|xxx|
