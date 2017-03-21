@@ -58,23 +58,23 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 -----|--------|
 |Descrição|Os alunos da disciplina Desenho de _Software_ irão gerenciar e desenvolver o projeto da aplicação nomeDoApp|
 |Tipo|xxx|
-|Responsabilidades|Desempenhar os papéis de: gerenciamento de projeto de _software_ e desenvolvimento de _software_|
+|Responsabilidades|Desempenhar os papéis de gerenciamento de projeto de _software_ e desenvolvimento de _software_|
 |Critérios de Sucesso|Apresentação de um produto que satisfaça todos os requisitos pré-estabelecidos para a entrega|
 |Envolvimento|Alto|
 
 ###### 3.4.2  _Coaches_
-|Representantes|xxx|
+|Representantes|Arthur Temporim, Rafael Akiyoshi|
 -----|--------|
-|Descrição| xxx|
+|Descrição|Monitores da disciplina de Desenho de _Software_ (FGA/UnB)|
 |Tipo|xxx|
-|Responsabilidades|xxx|
+|Responsabilidades|Prestar assistência aos alunos durante o processo de desenvolvimento de _software_, previnindo-os de erros ou falhas|
 |Critérios de Sucesso|xxx|
-|Envolvimento|xxx|
+|Envolvimento|Médio-Alto|
 
 ###### 3.4.3  Professor
-|Representantes|xxx|
+|Representantes|Milene Serrno|
 -----|--------|
-|Descrição| xxx|
+|Descrição||
 |Tipo|xxx|
 |Responsabilidades|xxx|
 |Critérios de Sucesso|xxx|
@@ -82,12 +82,12 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 
 #### 3.5. Perfis dos Usuários
 ###### 3.5.1 Estudantes
-|Representantes|xxx|
+|Representantes|Estudantes das engenharias do Campus Faculdade do Gama (UnB)|
 -----|--------|
-|Descrição| xxx|
+|Descrição|Alunos que queiram gerenciar suas atividades acadêmicas de maneira mais organizada.|
 |Tipo|xxx|
-|Responsabilidades|xxx|
-|Critérios de Sucesso|xxx|
+|Responsabilidades|Usuário final do aplicativo, dar _feedbacks_ sempre que possível|
+|Critérios de Sucesso|Satisfação do usuário ao utulizar o aplicativo|
 
 #### 3.6. Principais necessidades do usuário
 |Necessidade|Problema| solução Atual|Solução proposta|
