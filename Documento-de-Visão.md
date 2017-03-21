@@ -40,7 +40,7 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 #### 3.1. Resumo dos Envolvidos 
 |Nome|Descrição|Responsabilidades|
 |-----------|----|----|
-|Equipe de Desenho de _Software_|Alunos da disciplina de Desenho de _Software_ ministrado na FGA/UnB|Gerenciamento e desenvolvimento do projeto nomeDoProjeto|
+|Equipe de Desenho de _Software_|Alunos da disciplina de Desenho de _Software_ ministrada na FGA/UnB|Gerenciamento e desenvolvimento do projeto nomeDoProjeto|
 |_Coaches_|Monitor(es) da disciplina de Desenho de _Software_ na FGA/UnB|Auxiliar no planejamento e desenvolvimento da aplicação, tirando dúvidas ou repassando conhecimento|
 |Professor|Professora ministrante da disciplina de Desenho de _Software_ na FGA/UnB|Dar suporte ao grupo, repassar conhecimento, tirar dúvidas e aconselhar quando necessário|
 |Usuário do nomeDoApp|Alunos do _campus_ de engenharias da Universidade de Brasília, Faculdade do Gama|Serão os usuários finais da aplicação, para eles que o _software_ será destinado|
