@@ -56,7 +56,7 @@ Esse documento define em alto nível as necessidades dos usuários, os principai
 ###### 3.4.1  Equipe de Desenho de _Software_
 |Representantes|Gabriel Viana, Indiara Duarte, Julliana Almeida, Lucas Rufino, Matheus Costa, Matheus Oliveira, Ramon Sales, Stefânia Bezerra e Thiago Felix|
 -----|--------|
-|Descrição|Os alunos da disciplina Desenho de _Software_ irão gerenciar o projeto de desenvolvimento da aplicação nomeDoApp|
+|Descrição|Os alunos da disciplina Desenho de _Software_ irão gerenciar e desenvolver o projeto da aplicação nomeDoApp|
 |Tipo|xxx|
 |Responsabilidades|Desempenhar os papéis de: gerenciamento de projeto de _software_ e desenvolvimento de _software_|
 |Critérios de Sucesso|Apresentação de um produto que satisfaça todos os requisitos pré-estabelecidos para a entrega|
