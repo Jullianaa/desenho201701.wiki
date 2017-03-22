@@ -19,5 +19,7 @@
 
 >> [Documento de Arquitetura](https://github.com/Jullianaa/desenho201701/wiki/Documento-de-Arquitetura)
 
+>> [Diagrama de Sequência](https://github.com/Jullianaa/desenho201701/wiki/Diagrama-de-Sequ%C3%AAncia)
+
 >**Gerenciamento do Projeto**
 >> [Plano da Iteração 1](https://github.com/Jullianaa/desenho201702/wiki/Plano-de-itera%C3%A7%C3%A3o-01)
