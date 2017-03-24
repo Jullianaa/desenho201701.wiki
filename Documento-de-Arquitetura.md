@@ -23,6 +23,8 @@ Utilizando o padrão MVP, evita que as classes fiquem sobrecarregadas e facilita
 ### 5.Visão
 #### 5.1. Visão de Caso de Uso
 #### 5.1.1. Atores
+Nesse sistema haverão dois atores: o estudante e o sistema.
+
 #### 5.1.1. Diagrama de Caso de Uso 
 #### 5.2. Visão Lógica 
 #### 5.3. Visão de Processos
