@@ -28,6 +28,7 @@ Nesse sistema haverão dois atores: o estudante e o sistema.
 #### 5.1.1. Diagrama de Caso de Uso 
 #### 5.2. Visão Lógica 
 #### 5.2.1. Diagrama de pacotes 
+![diagram_pacotes](https://github.com/Jullianaa/desenho201701/blob/master/Imagens/diagrama_de_pacotes.jpeg)
 #### 5.2.2. Diagrama de Classe
 #### 5.3. Visão de Processos
 #### 5.4. Visão de Dados
