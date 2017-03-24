@@ -2,6 +2,8 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 22/03/2017|1.0|Criação do documento|Stefania Bezerra|ão de 
 24/03/2017|1.1|Introdução, Finalidade e Escopo|Julliana Almeida|
+24/03/2017|1.1|Metas, Restrições e Decisões Arquiteturais|Julliana Almeida|
+24/03/2017|1.1|Diagrama de caso de uso|Lucas Rufino|
 
 ### 1. Introdução
 Esse documento exibe uma visão geral da arquitetura de software do aplicativo (nomeDoApp).
