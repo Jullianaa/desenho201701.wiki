@@ -26,6 +26,7 @@ Fonte: https://medium.com/android-dev-br/desmistificando-o-mvc-e-mvp-no-android-
 #### 5.1.1. Atores
 Nesse sistema haverão dois atores: o estudante e o sistema.
 #### 5.1.1. Diagrama de Caso de Uso 
+![Diagrama de Casos de Uso](https://github.com/Jullianaa/desenho201701/blob/master/Imagens/diagrama_de_casos_de_uso.png)
 #### 5.2. Visão Lógica 
 #### 5.2.1. Diagrama de pacotes 
 ![diagram_pacotes](https://github.com/Jullianaa/desenho201701/blob/master/Imagens/diagrama_de_pacotes.jpeg)
