@@ -1,6 +1,6 @@
 ## 1. Introdução
 
-<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, que se iniciou no dia 13 de março e se finaliza no dia 27 de março, com duração de duas semanas. Nessa iteração, serão desenvolvidos os documentos de visão e caso de uso,especificação suplementar, regras de negócio, o modelo de domínio, documento de arquitetura, diagrama de sequência do sistema, além do desenvolvido o caso de uso xxxx.</p>
+<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, que se iniciou no dia 19 de março e se finaliza no dia 26 de março, com duração de uma semana. Nessa iteração, serão desenvolvidos os documentos de visão e caso de uso,especificação suplementar, regras de negócio, o modelo de domínio, documento de arquitetura, diagrama de sequência do sistema, além do desenvolvido o caso de uso xxxx.</p>
 
 ## 2. Plano da Iteração
 
@@ -17,8 +17,6 @@
 * **Diagrama de sequência:** Será desenvolvido o Diagrama de Sequência do Sistema, o qual descreve a interação entre os atores e o sistema, organizados em ordem cronológica.
 
 * **Especificação suplementar:** A especificação suplementar tem o intuito de documentar os requisitos não funcionais do sistema. 
-
-* **Fazer guia de estilo:** Esse documento tem o objetivo de estabelecer um conjunto de regras para padronizar o estilo de programação dos integrantes da equipe e tornar o projeto mais elegante.
 
 ## 3. Recursos
 
