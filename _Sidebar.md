@@ -10,7 +10,7 @@
 
 >> [Documento de Casos de Uso](https://github.com/Jullianaa/desenho201701/wiki/Documento-de-Casos-de-Uso)
 
->> [Especificação suplementar](https://github.com/Jullianaa/desenho201701/wiki/Especifica%C3%A7%C3%A3o-suplementar)
+>> [NFR](https://github.com/Jullianaa/desenho201701/wiki/NFR)
 
 >**Análise e Design**
 >> [Análise de Custo](https://github.com/Jullianaa/desenho201701/wiki/An%C3%A1lise-de-Custo)
