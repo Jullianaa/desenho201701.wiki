@@ -19,14 +19,16 @@ Utilizando o padrão MVP, evita que as classes fiquem sobrecarregadas e facilita
 * Presenter (Interface): interface que define os eventos que o Presenter poderá responder.
 * Presenter: recupera os dados e faz as alterações necessárias para exibir na view.
 ![Padrão MVP](https://github.com/Jullianaa/desenho201701/blob/master/Imagens/mvp.jpeg)
+Fonte: https://medium.com/android-dev-br/desmistificando-o-mvc-e-mvp-no-android-abe927d01df7#.2v107i5uy(2017)
 
 ### 5.Visão
 #### 5.1. Visão de Caso de Uso
 #### 5.1.1. Atores
 Nesse sistema haverão dois atores: o estudante e o sistema.
-
 #### 5.1.1. Diagrama de Caso de Uso 
 #### 5.2. Visão Lógica 
+#### 5.2.1. Diagrama de pacotes 
+#### 5.2.2. Diagrama de Classe
 #### 5.3. Visão de Processos
 #### 5.4. Visão de Dados
 ### 6. Bibliografia
