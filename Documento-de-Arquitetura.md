@@ -17,7 +17,7 @@ Utilizando o padrão MVP, evita que as classes fiquem sobrecarregadas e facilita
 * Model: é a interface que define o modelo de dados que será utilizado na aplicação.
 * View: manipula os eventos da interface do usuário e gerencia os elementos que serão mostrados para o usuário.
 * Presenter (Interface): interface que define os eventos que o Presenter poderá responder.
-* Presenter: ele recupera os dados e faz as alterações necessárias para exibir na view.
+* Presenter: recupera os dados e faz as alterações necessárias para exibir na view.
 
 
 ### 5.Visão
