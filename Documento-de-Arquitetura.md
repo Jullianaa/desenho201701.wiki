@@ -13,6 +13,13 @@ Esse documento tem finalidade de apresentar uma visão geral sobre a arquitetura
 Nesse documento estará disónível diagrama de caso de uso, diagrama de classe e diagrama de pacotes.
 
 ### 4. Metas, Restrições e Decisões Arquiteturais
+Utilizando o padrão MVP, evita que as classes fiquem sobrecarregadas e facilita a implementação de testes unitários automatizados. Veja a seguir uma breve descrição de cada camada:
+* Model: é a interface que define o modelo de dados que será utilizado na aplicação.
+* View: é a interface que exibe dados e guia o usuário à camada presenter para realizar a ação desejada.
+* Presenter (Interface): interface que define os eventos que o Presenter poderá responder.
+* Presenter: ele recupera os dados e faz as alterações necessárias para exibir na view.
+
+
 ### 5.Visão
 #### 5.1. Visão de Caso de Uso
 #### 5.2. Visão Lógica 
