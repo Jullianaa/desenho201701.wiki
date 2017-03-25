@@ -1,6 +1,6 @@
 >**Processo**
 >> [Modelagem do Processo de Software](https://github.com/Jullianaa/desenho201701/wiki/Modelagem-do-Processo)
->> [Plano de Desenvolvimento] (https://github.com/Jullianaa/desenho201701/wiki/Plano-de-Desenvolvimento-de-Software)
+>> [Plano de Desenvolvimento](https://github.com/Jullianaa/desenho201701/wiki/Plano-de-Desenvolvimento-de-Software)
 
 >**Requisitos**
 >> [Técnicas de Elicitação](https://github.com/Jullianaa/desenho201701/wiki/T%C3%A9cnicas-de-Elicita%C3%A7%C3%A3o)
