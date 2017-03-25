@@ -23,6 +23,7 @@ A técnica de questionário se faz necessária quando existe uma quantidade gran
 
 ## 2. Resultado da aplicação das técnicas utilizadas
 #### 2.1 Artefatos do _Brainstorming_
+![](http://imgur.com/kYiHFRB.jpg)
 
 #### 2.2 Artefatos da Prototipagem
 
