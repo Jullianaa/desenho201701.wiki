@@ -28,7 +28,6 @@ Um smartphone com as seguintes especificações:
 
 #### 3.4. Requisitos de Suportabilidade
 
-* Possibilidade de instalação;
 * Possibilidade de configuração;
 * Manutenibilidade.
 
