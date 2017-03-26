@@ -10,34 +10,43 @@ A definição de requisitos não-funcionais documenta e rastreia as informaçõe
 
 ### 2. Visão Geral de Requisitos de Negócios
 
-#### 2.1. Suposições / Restrições
-
 ### 3. Requisitos Não-Funcionais
 
 #### 3.1. Requisitos de Hardware
 
+Um smartphone com as seguintes especificações:
 * Memória RAM de 512mb;
-* Processador de 1Ghz
+* Processador de 1Ghz.
 
 #### 3.2. Requisitos de Software
 
-* Android 4.0 ou posterior
+* Android 4.0 ou posterior.
 
 #### 3.3. Requisitos de Desempenho
 
+* Tempo de resposta: Realtime.
+
 #### 3.4. Requisitos de Suportabilidade
 
-#### 3.5. Requisitos de Segurança
+* Possibilidade de instalação;
+* Possibilidade de configuração;
+* Manutenibilidade.
 
-#### 3.6. Requisitos de Interface
+#### 3.5. Requisitos de Confiabilidade
+
+* Possibilidade de recuperação.
+
+#### 3.6. Requisitos de Usabilidade
+
+Fatores Humanos: 
+* Design Iterativo.
 
 #### 3.7. Requisitos de Disponibilidade
 
-#### 3.8. Suposições / Restrições
+* Disponibilidade: 24x7.
 
 ### 4. Requisitos de Conformidade
-
-#### 4.1. Suposições / Restrições
+Devem estar de acordo com as funcionalidades que foram propostas.
 
 
 
