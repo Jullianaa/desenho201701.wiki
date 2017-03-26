@@ -38,7 +38,7 @@ Nesse sistema haverão dois atores: o estudante e o sistema.
 #### 5.4. Visão de Dados
 ### 6. Tamanho e Desempenho
 
-Por se tratar de uma aplicação de gerenciamento pessoal e local(dados salvos localmente no dispositivo), não haverão dados transmitidos à algum servidor, e apenas serão utilizados recursos do próprio dispositivo, tais como notificações, logo, se trata de uma aplicação de pequeno porte. Em questões de desempenho, o principal ponto deve ser a fluidez com que o usuário salva suas atividades e preferências, o que pode ser afetado diretamente pela qualidade do dispositivo em que a aplicação está sendo utilizada.
+Por se tratar de uma aplicação de gerenciamento pessoal e local(dados salvos localmente no dispositivo) ou quando o usuário desejar, pode ser feito o backup dos dados para o Google Drive, não haverão dados transmitidos à algum servidor em tempo real, e apenas serão utilizados recursos do próprio dispositivo, tais como notificações e integração com o Google Drive, logo, se trata de uma aplicação de pequeno porte. Em questões de desempenho, o principal ponto deve ser a fluidez com que o usuário salva suas atividades e preferências, o que pode ser afetado diretamente pela qualidade do dispositivo em que a aplicação está sendo utilizada.
 ### 7. Qualidade
 
 ### 8. Bibliografia
