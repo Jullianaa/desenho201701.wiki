@@ -13,7 +13,7 @@ Esse documento exibe uma visão geral da arquitetura de software do aplicativo (
 Esse documento tem finalidade de apresentar uma visão geral sobre a arquitetura de software utilizada no projeto para construção do aplicativo nomeDoApp, de modo a estabelecer padrões de projeto e modularização de software, além disso aplicar reutilização de software.
 
 ### 3. Escopo
-Nesse documento estará dispónível diagrama de caso de uso, diagrama de classe e diagrama de pacotes.
+Nesse documento estará disponível diagrama de caso de uso, diagrama de classe e diagrama de pacotes.
 
 ### 4. Metas, Restrições e Decisões Arquiteturais
 Utilizando o padrão MVP, evita que as classes fiquem sobrecarregadas e facilita a implementação de testes unitários automatizados. Veja a seguir uma breve descrição de cada camada:
