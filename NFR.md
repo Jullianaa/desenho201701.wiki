@@ -16,7 +16,12 @@ A definição de requisitos não-funcionais documenta e rastreia as informaçõe
 
 #### 3.1. Requisitos de Hardware
 
+* Memória RAM de 512mb;
+* Processador de 1Ghz
+
 #### 3.2. Requisitos de Software
+
+* Android 4.0 ou posterior
 
 #### 3.3. Requisitos de Desempenho
 
