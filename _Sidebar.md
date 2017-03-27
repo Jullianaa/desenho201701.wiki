@@ -4,7 +4,7 @@
 >> [Plano de Desenvolvimento](https://github.com/Jullianaa/desenho201701/wiki/Plano-de-Desenvolvimento-de-Software)
 
 >**Requisitos**
->> [Elicitação de Requisitos](https://github.com/Jullianaa/desenho201701/wiki/T%C3%A9cnicas-de-Elicita%C3%A7%C3%A3o)
+>> [Elicitação de Requisitos](https://github.com/Jullianaa/desenho201701/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos)
 
 >> [Glossário](https://github.com/Jullianaa/desenho201701/wiki/Gloss%C3%A1rio)
 
