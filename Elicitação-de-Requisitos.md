@@ -28,6 +28,13 @@ Nessa primeira fase o grupo foi tendo ideias sobre as funcionalidades que mais s
 ![](http://imgur.com/kYiHFRB.jpg)
 
 #### 2.2 Artefatos da Prototipagem
+Nessa atividade foi realizado um protótipo para a melhor visualização e entendimento dos membros da equipe
+
+![](http://imgur.com/zzIQQmM.jpg)
+
+![](http://imgur.com/kbpmwzU.jpg)
+
+![](http://imgur.com/uOw4QIL.jpg)
 
 #### 2.3 Artefatos do Questionário
 Foi aplicado um questionário na Universidade de Brasília - Campus Gama, para descobrir o interesse do publico na utilização do aplicativo, assim como descobrir qual a tecnologia (Android, Web ou iOS) a maioria utilizaria. Abaixo segue o resultado ate o momento do questionário:
