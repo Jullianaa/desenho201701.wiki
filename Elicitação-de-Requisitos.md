@@ -23,13 +23,23 @@ A técnica de questionário se faz necessária quando existe uma quantidade gran
 
 ## 2. Resultado da aplicação das técnicas utilizadas
 #### 2.1 Artefatos do _Brainstorming_
+Nessa primeira fase o grupo foi tendo ideias sobre as funcionalidades que mais seriam interessantes para o aplicativo. O resultado se encontra abaixo:
+
 ![](http://imgur.com/kYiHFRB.jpg)
 
 #### 2.2 Artefatos da Prototipagem
 
 #### 2.3 Artefatos do Questionário
+Foi aplicado um questionário na Universidade de Brasília - Campus Gama, para descobrir o interesse do publico na utilização do aplicativo, assim como descobrir qual a tecnologia (Android, Web ou iOS) a maioria utilizaria. Abaixo segue o resultado ate o momento do questionário:
 
-
+![](http://imgur.com/JF5Q3Ma.jpg)
+![](http://imgur.com/pqKPrsd.jpg)
+![](http://imgur.com/P1QmcsL.jpg)
+![](http://imgur.com/y89ecwg.jpg)
+![](http://imgur.com/gWGhCsc.jpg)
+![](http://imgur.com/RNaxH5U.jpg)
+![](http://imgur.com/ffYREeP.jpg)
+![](http://imgur.com/5onO7rk.jpg)
 
 ###### Referências
 SOMMERVILLE, IAN. Software Engineering, 9th Edition. Pearson, 2011.
