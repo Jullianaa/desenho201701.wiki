@@ -7,7 +7,7 @@ Descrição
 
 |Nome|GitHub|
 |----|------|
-|Gabriel Dias Viana|[@GabrielXYZViana](https://github.com/GabrielXYZViana)|
+|Gabriel Dias Viana|[@GabrielDViana](https://github.com/GabrielDViana)|
 |Indiara Duarte|[@inddiara](https://github.com/inddiara)|
 |Julliana do Couto Almeida|[@Jullianaa](https://github.com/Jullianaa)|
 |Lucas Rufino Travassos|[@lucaslrt](https://github.com/lucaslrt)|
