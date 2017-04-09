@@ -5,6 +5,7 @@ Data|Versão|Descrição|Autor
 24/03/2017|1.2|Metas, Restrições e Decisões Arquiteturais|Julliana Almeida|
 24/03/2017|1.3|Diagrama de caso de uso|Lucas Rufino|
 25/03/2017|1.4|Tamanho e Desempenho|Gabriel Viana|
+09/04/2017|1.5|Diagrama de Caso de Uso|Stefânia Bezerra|
 
 ### 1. Introdução
 Esse documento exibe uma visão geral da arquitetura de software do aplicativo (nomeDoApp).
