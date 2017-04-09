@@ -1,6 +1,14 @@
 ## 1. Introdução
 
-<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, que se iniciou no dia 19 de março e se finaliza no dia 26 de março, com duração de uma semana. Nessa iteração, serão desenvolvidos os documentos de visão e caso de uso,especificação suplementar, regras de negócio, o modelo de domínio, documento de arquitetura, diagrama de sequência do sistema, além do desenvolvido o caso de uso xxxx.</p>
+Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, que se iniciou no dia 19 de março e se finaliza no dia 26 de março, com duração de uma semana. Nessa iteração, serão desenvolvidos: 
+* [Documento de visão](https://github.com/Jullianaa/desenho201701/wiki/Documento-de-Vis%C3%A3o).
+* [Elicitação de requisitos](https://github.com/Jullianaa/desenho201701/wiki/Elicita%C3%A7%C3%A3o-de-Requisitos)
+* Começo do [Glossário](https://github.com/Jullianaa/desenho201701/wiki/Gloss%C3%A1rio)
+* A primeira versão do [NFR](https://github.com/Jullianaa/desenho201701/wiki/NFR)
+* [Análise de custo](https://github.com/Jullianaa/desenho201701/wiki/An%C3%A1lise-de-Custo)
+* [Análise de risco](https://github.com/Jullianaa/desenho201701/wiki/An%C3%A1lise-de-risco)
+* A primeira versão do [Documento de arquitetura](https://github.com/Jullianaa/desenho201701/wiki/Documento-de-Arquitetura)
+* [Modelagem do Processo](https://github.com/Jullianaa/desenho201701/wiki/Modelagem-do-Processo)
 
 ## 2. Plano da Iteração
 
@@ -10,20 +18,32 @@
 
 * **Documento de Arquitetura:**  Esse documento inclui, nesta versão, o Diagrama de Caso de Uso, Diagrama de Classe e Diagrama de Pacotes.
 
-* **Regras de negócio:**  Serão documentadas as regras de negócio, sendo estas leis e regulamentos impostos ao negócio.
+* **NFR Framework:** A especificação suplementar tem o intuito de documentar os requisitos não funcionais do sistema. 
 
-* **Modelo de domínio:** Será desenvolvido o Modelo de Domínio, que consiste em um modelo de objeto de negócios, ilustrando as entidades, atributos e relacionamentos necessários na construção do produto.
+* **Elicitação de requisitos:**  A elicitação dos requisitos tem como objetivo definir as técnicas que serão necessárias para o maior conhecimento do que será desenvolvido no projeto.
 
-* **Diagrama de sequência:** Será desenvolvido o Diagrama de Sequência do Sistema, o qual descreve a interação entre os atores e o sistema, organizados em ordem cronológica.
+* **Glossário:**  Definições de palavras existente no projeto.
 
-* **Especificação suplementar:** A especificação suplementar tem o intuito de documentar os requisitos não funcionais do sistema. 
+* **Análise de custo:** Esse documento tem por objetivo avaliar os custos que serão usados no decorrer do projeto.
+
+* **Análise de risco:** Esse documento avalia todos os riscos que poderão ocorrer no desenvolvimento do projeto.
+
+* **Modelagem do processo:** Tem finalidade de apresentar todas as atividades e artefatos gerados.
 
 ## 3. Recursos
 
 ### 3.1. Recursos 
 |Nome|Função|
 |----|------|
-|Julliana Almeida|Desenvolvedor e Gerente do Projeto|
+|Gabriel Dias Viana|Desenvolvedor|
+|Indiara Duarte|Desenvolvedor|
+|Julliana do Couto Almeida|Desenvolvedor|
+|Lucas Rufino Travassos|Desenvolvedor|
+|Matheus de Oliveira Silva|[Desenvolvedor|
+|Matheus Henrique Sousa Costa|Desenvolvedor|
+|Ramon Silva Sales|Desenvolvedor|
+|Stefânia Bezerra da Silva|Desenvolvedor|
+|Thiago Rafael Felix Moreira|Desenvolvedor|
 
 
 ### 3.2. Recursos Materiais
@@ -35,7 +55,7 @@
 
 ## 4. Casos de Uso
 
-Nesta iteração será implementado o caso de uso xxxxx.
+Nesta iteração não serão implementados casos de uso.
 
 ## 5. Critérios de Avaliação
 
@@ -43,8 +63,11 @@ Nesta iteração será implementado o caso de uso xxxxx.
 
 * Aprovação dos artefatos por toda a equipe
 
-* Aprovação da implementação do caso de uso xxxxxxxxx por toda equipe
-
 ## 6. Planejamento da Próxima Iteração
 
-* Implementar casos de uso: . 
+* Refinamento da documentação
+* E desenvolvimento das Histórias : 
+UC08 - US01;
+UC08 - US02;
+UC04 - US01;
+UC04 - US02.
