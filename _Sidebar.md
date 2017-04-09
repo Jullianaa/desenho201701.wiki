@@ -12,6 +12,8 @@
 
 >> [Documento de Casos de Uso](https://github.com/Jullianaa/desenho201701/wiki/Documento-de-Casos-de-Uso)
 
+>> [User Stories](https://github.com/Jullianaa/desenho201701/wiki/User-Stories)
+
 >> [NFR](https://github.com/Jullianaa/desenho201701/wiki/NFR)
 
 >**Análise e Design**
