@@ -6,13 +6,13 @@ Data|Versão|Descrição|Autor
 20/03/2017|1.3|Descrição dos _Stakeholders_|Thiago Felix|
 25/03/2017|1.4|Grandes mudanças - Sincronização com o modelo do drive|Matheus Oliveira|
 ### 1. Introdução
-O propósito deste documento é estabelecer uma visão geral sobre o sistema NãoBombei, definindo suas necessidades e características gerais, baseadas nas necessidades dos usuários finais, suas causas e como o sistema as solucionará. 
+O propósito deste documento é estabelecer uma visão geral sobre o sistema SchoolApp, definindo suas necessidades e características gerais, baseadas nas necessidades dos usuários finais, suas causas e como o sistema as solucionará. 
 
 #### 1.1. Propósito
-O propósito deste documento é coletar, analisar e definir as necessidades e características, utilizando uma visão de alto-nível, do sistema Não Bombei. Aqui estarão presentes as necessidades dos stakeholders e dos usuários do sistema, além do porquê da solução e porque essas necessidades existem.
+O propósito deste documento é coletar, analisar e definir as necessidades e características, utilizando uma visão de alto-nível, do sistema SchoolApp. Aqui estarão presentes as necessidades dos stakeholders e dos usuários do sistema, além do porquê da solução e porque essas necessidades existem.
 
 #### 1.2. Escopo
-O documento está limitado a descrever o projeto Não Bombei, que está sendo desenvolvido por estudantes de Engenharia de Software da Universidade de Brasília - Faculdade do Gama, para a disciplina de Desenho de Software, semestre 1.2017.
+O documento está limitado a descrever o projeto SchoolApp, que está sendo desenvolvido por estudantes de Engenharia de Software da Universidade de Brasília - Faculdade do Gama, para a disciplina de Desenho de Software, semestre 1.2017.
 No momento, o projeto não tem nenhuma outra relação com qualquer outro projeto, aplicação ou negócio.
 
 #### 1.3. Visão geral do documento
@@ -29,7 +29,7 @@ Em “Funcionalidades do produto”, as capacidades e características do sistem
  Por fim, as outras seções do documento, descrevem os requisitos não-funcionais do sistema em alto-nível, assim como limitações e outros requisitos do sistema, caso sejam necessários serem aplicados.
 
 #### 1.4. Definições, Acrônimos, e Abreviações
-* NãoBombei: Nome do aplicativo
+* SchoolApp: Nome do aplicativo
 * Stakeholder: Pessoas envolvidas no projeto que tem interesse na criação do sistema
 * UnB: Universidade de Brasília
 * FGA: Faculdade do Gama
@@ -53,7 +53,7 @@ Atualmente, existem muitos estudantes que possuem grande dificuldade de organiza
 |**Para**|Estudantes com dificuldades de organização do semestre|
 |-----------|----|
 |**Que**|Gostariam de poder organizar o semestre de forma mais simples|
-|**O NãoBombei**|É um aplicativo|
+|**O SchoolApp**|É um aplicativo|
 |**Que**|Permite administrar as informações do semestre e organizar compromissos|
 |**Ao contrario**|De outros aplicativos de organização|
 |**Nosso produto**|Irá simplificar a organização do estudante com foco no ambiente da UnB-FGA| 
@@ -62,10 +62,10 @@ Atualmente, existem muitos estudantes que possuem grande dificuldade de organiza
 #### 3.1. Resumo dos Envolvidos 
 |Nome|Descrição|Responsabilidades|
 |-----------|----|----|
-|Equipe de Desenho de _Software_|Alunos da disciplina de Desenho de _Software_ ministrada na FGA/UnB|Gerenciamento e desenvolvimento do projeto NãoBombei|
+|Equipe de Desenho de _Software_|Alunos da disciplina de Desenho de _Software_ ministrada na FGA/UnB|Gerenciamento e desenvolvimento do projeto SchoolApp|
 |_Coaches_|Monitor(es) da disciplina de Desenho de _Software_ na FGA/UnB|Auxiliar no planejamento e desenvolvimento da aplicação, tirando dúvidas ou repassando conhecimento|
 |Professor|Professora ministrante da disciplina de Desenho de _Software_ na FGA/UnB|Dar suporte ao grupo, repassar conhecimento, tirar dúvidas e aconselhar quando necessário|
-|Usuário do NãoBombei|Estudantes da UnB-FGA|Estudantes que gostariam de uma forma de poder organizar o semestre mais simples|
+|Usuário do SchoolApp|Estudantes da UnB-FGA|Estudantes que gostariam de uma forma de poder organizar o semestre mais simples|
 
 #### 3.2. Resumo dos Usuários
 |Nome|Descrição|
@@ -81,7 +81,7 @@ Dependendo, as informações passadas em um momento podem mudar em outro. Nesse 
 ###### 3.4.1  Equipe de Desenho de _Software_
 |Representantes|Gabriel Viana, Indiara Duarte, Julliana Almeida, Lucas Rufino, Matheus Costa, Matheus Oliveira, Ramon Sales, Stefânia Bezerra e Thiago Felix|
 -----|--------|
-|Descrição|Os alunos da disciplina Desenho de _Software_ irão gerenciar e desenvolver o projeto da aplicação NãoBombei|
+|Descrição|Os alunos da disciplina Desenho de _Software_ irão gerenciar e desenvolver o projeto da aplicação SchoolApp|
 |Tipo|Desenvolvedores e estudantes de Desenho de Software|
 |Responsabilidades|Desempenhar os papéis de gerenciamento de projeto de _software_ e desenvolvimento de _software_|
 |Critérios de Sucesso|Apresentação de um produto que satisfaça todos os requisitos pré-estabelecidos para a entrega|
@@ -126,7 +126,7 @@ Dependendo, as informações passadas em um momento podem mudar em outro. Nesse 
 
 ### 4. Visão geral do produto
 #### 4.1. Perspectiva do Produto
-O sistema Não bombei será um aplicativo mobile para o sistema operacional Android que irá permitir que estudantes com a necessidade de se organizar melhor possam ser atendidos. O aplicativo será instalado localmente no smartphone Android do usuário, via um pacote de instalação.
+O sistema SchoolApp será um aplicativo mobile para o sistema operacional Android que irá permitir que estudantes com a necessidade de se organizar melhor possam ser atendidos. O aplicativo será instalado localmente no smartphone Android do usuário, via um pacote de instalação.
 
 Utilizando o aplicativo, será apresentada uma página inicial com as informações mais relevantes para o usuário. Por exemplo, matérias onde o número de faltas está próximo do máximo; provas que estão próximas; datas e horários de monitoria.
 
@@ -163,7 +163,7 @@ O aplicativo será instalado localmente no dispositivo do usuário, ou seja, o a
 Não há requisitos de licenciamento e distribuição de licenças para qualquer versão o sistema. O sistema será entregue “como ele está” ao usuário final, de forma gratuita, sem a necessidade de obter uma licença de uso por qualquer motivo. 
 
 ### 5. Funcionalidades do produto
-Nesta seção do documento, serão descritas em alto-nível as funcionalidades do sistema Não Bombei. Essas funcionalidades serão descritas de forma breve, de forma que mostre como as funcionalidades trazem benefícios aos usuários.
+Nesta seção do documento, serão descritas em alto-nível as funcionalidades do sistema SchoolApp. Essas funcionalidades serão descritas de forma breve, de forma que mostre como as funcionalidades trazem benefícios aos usuários.
 
 #### 5.1 Gerenciar matérias
 O usuário terá uma página no aplicativo responsável por gerenciar as matérias que ele está cursando no semestre. Nessa página, será possível adicionar e remover matérias.
@@ -210,7 +210,7 @@ Para a funcionalidade ser habilitada, será necessário primeiramente que o usu�
 
 ### 7. Alcance de Qualidade
 
-Esta seção do documento define os alcances da qualidade para performance, robustez, tolerância a falhas, usabilidade e características similares para o sistema Não Bombei, que não estão presentes na seção de características do produto. 
+Esta seção do documento define os alcances da qualidade para performance, robustez, tolerância a falhas, usabilidade e características similares para o sistema SchoolApp, que não estão presentes na seção de características do produto. 
 
 #### 7.1 Disponibilidade
 * O sistema deverá estar disponível dependentemente da disponibilidade do dispositivo instalado, ou seja, caso o dispositivo esteja desligado, o sistema não deverá estar obrigatoriamente funcionando.
