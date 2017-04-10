@@ -1,7 +1,8 @@
-Welcome to the nomeDaAplicação wiki!
-Nome da Aplicação
+Welcome to the SchoolApp wiki!
 
-Descrição
+## Descrição
+O SchoolApp é um aplicativo em Android que tem como objetivo ajudar os alunos da FGA a administrarem o seu semestre.
+
 
 ## Equipe 
 
