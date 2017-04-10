@@ -1,6 +1,6 @@
 ## 1. Introdução
 
-<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na segunda iteração do projeto, que se iniciou no dia 03 e se finaliza no dia 09 de Abril, com duração de uma semana. Nessa iteração, os documentos serão refinados com o propósito de atualizá-los de acordo com as novas necessidades identificadas..</p>
+<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na segunda iteração do projeto, que se iniciou no dia 03 e se finaliza no dia 16 de Abril, com duração de uma semana. Nessa iteração, os documentos serão refinados com o propósito de atualizá-los de acordo com as novas necessidades identificadas..</p>
 
 ## 2. Plano da Iteração
 
