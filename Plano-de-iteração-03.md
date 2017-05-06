@@ -6,7 +6,7 @@
 
 ### 2.1. Atividades da Iteração
 * **Refinamento dos documentos**
-* **Desenvolvimento das histórias:**  
+* **consertar bugs**
 
 ## 3. Recursos
 
