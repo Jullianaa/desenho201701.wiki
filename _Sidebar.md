@@ -23,6 +23,9 @@
 
 >> [Diagrama de Sequência](https://github.com/Jullianaa/desenho201701/wiki/Diagrama-de-Sequ%C3%AAncia)
 
+>**Padrão de Projeto**
+>>[GRASP](https://github.com/Jullianaa/desenho201701/wiki/GRASP)
+
 >**Gerenciamento do Projeto**
 >> [Plano da Iteração 1](https://github.com/Jullianaa/desenho201702/wiki/Plano-de-itera%C3%A7%C3%A3o-01)
 
