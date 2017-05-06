@@ -37,7 +37,7 @@ informações acesse o link [Uso do framework NFR](http://wer.inf.puc-rio.br/WER
 
 Acesse o código completo [aqui](https://github.com/Jullianaa/desenho201701/blob/development/SchoolApp/app/src/main/java/com/schoolapp/desenho/schoolapp/dao/DisciplineClassDAO.java)
 
- **UC - Use Case** : Requisito funcional usado em metodologia tradicional
+ **UC - Use Case** : Requisito funcional usado em metodologia tradicional, é um conjunto de interações entre o sistema e o(s) ator(es). Um UC de ter título do caso de uso, justificativa, descrição, objetivo. Além de deixar claro quem são os atores envolvidos.
 
-**US - User Story** : Requisito funcional usado em metodologia ágil
+**US - User Story** : Requisito funcional usado em metodologia ágil, na prática é uma ação que o usuário faria ao usar sua aplicação. Uma história de usuário deve seguir o acrônimo INVEST: I (Independente) - N (Negociável) - V (Valioso) - E (Estimável) - S (Pequeno) - T (testável).
 
