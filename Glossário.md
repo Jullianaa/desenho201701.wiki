@@ -16,7 +16,7 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 
 ### 2. Definições
 
-**SchoolApp** : Nome do aplicativo
+**SchoolApp** : Nome do que está sendo desenvolvido nesse projeto.
 
  **MVP** : MVP é uma sigla que vem do inglês "Model View Presenter" e é um padrão de desenho de interface de usuário  projetado para facilitar os testes unitários automatizados e melhorar a separação a lógica de apresentação, dessa forma vamos ver o que isos significa:
 
@@ -26,7 +26,9 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 Para mais informações acesse o link [Model-view-presenter em java](http://javafree.uol.com.br/artigo/871446/Apresentando-ModelViewPresenter-o-MVC-focado-na-visualizacao.html)
 
 
- **NFR Framework** : Usado para documentação de Requisitos não-funcionais 
+ **NFR Framework** : é um framework criado por Chung, na Universidade de Toronto, usado para modelar requisitos não-funcionais, que são requisitos que não descreve o que o sistema irá fazer mas sim como fará. No III workshop de requisitos da PUC-RIO foi lançado um artigo chamado "O Uso do Framework NFR no Projeto de Banco de Dados Distribuído" que ilustra um exemplo da utilização do NFR, veja na imagem abaixo. Para mais
+informações acesse o link [Uso do framework NFR](http://wer.inf.puc-rio.br/WERpapers/artigos/artigos_WER00/santos.pdf)
+
 
 **DAO -  Data Access Object** : Padrão de persistência de dados
 
