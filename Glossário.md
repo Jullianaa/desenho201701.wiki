@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor
 10/04/2017|1.1|Inserção de alguns termos|Stefânia Bezerra|
 
 ### 1. Introdução
-Neste documento é apresentado os principais termos utilizados no (nome do app).
+Neste documento é apresentado os principais termos utilizados no SchoolApp.
 
 #### 1.1 Finalidade
 A finalidade do documento é definir os termos utilizados na aplicação a fim de padroniza-los 
