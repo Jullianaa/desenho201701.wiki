@@ -28,6 +28,8 @@ Para mais informações acesse o link [Model-view-presenter em java](http://java
 
  **NFR Framework** : é um framework criado por Chung, na Universidade de Toronto, usado para modelar requisitos não-funcionais, que são requisitos que não descreve o que o sistema irá fazer mas sim como fará. No III workshop de requisitos da PUC-RIO foi lançado um artigo chamado "O Uso do Framework NFR no Projeto de Banco de Dados Distribuído" que ilustra um exemplo da utilização do NFR, veja na imagem abaixo. Para mais
 informações acesse o link [Uso do framework NFR](http://wer.inf.puc-rio.br/WERpapers/artigos/artigos_WER00/santos.pdf)
+
+
 ![Exemplo de aplicação do NFR framework](https://github.com/Jullianaa/desenho201701/blob/development/Imagens/Captura%20de%20tela%20de%202017-05-06%2010-38-01.png)
 
 **DAO -  Data Access Object** : Padrão de persistência de dados
