@@ -18,7 +18,13 @@ O documento está organizado em subseções, onde cada subseção é um termo. P
 
 **SchoolApp** : Nome do aplicativo
 
- **MVP** -  Model View Presenter : Arquitetura do Android
+ **MVP** : MVP é uma sigla que vem do inglês "Model View Presenter" e é um padrão de desenho de interface de usuário  projetado para facilitar os testes unitários automatizados e melhorar a separação a lógica de apresentação, dessa forma vamos ver o que isos significa:
+
+    Model é uma interface que define o modelo de dados que será exibido ou alterado na interface do usuário.
+    View é uma interface que exibe de fato os dados (o modelo) e guia os comandos do usuário (eventos) à camada Presenter para atuar sobre os dados.
+    A interface Presenter atua sobre a Model e a View. Ela recupera os dados dos repositórios (modelo), e os formata para exibi-los na View.
+Para mais informações acesse o link [Model-view-presenter em java](http://javafree.uol.com.br/artigo/871446/Apresentando-ModelViewPresenter-o-MVC-focado-na-visualizacao.html)
+
 
  **NFR Framework** : Usado para documentação de Requisitos não-funcionais 
 
