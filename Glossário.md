@@ -32,7 +32,7 @@ informações acesse o link [Uso do framework NFR](http://wer.inf.puc-rio.br/WER
 
 ![Exemplo de aplicação do NFR framework](https://github.com/Jullianaa/desenho201701/blob/development/Imagens/Captura%20de%20tela%20de%202017-05-06%2010-38-01.png)
 
-**DAO -  Data Access Object** : Padrão de persistência de dados
+**DAO -  Data Access Object** : O termo DAO significa objeto de acesso de dados que é um padrão de persistência de dados que separa as regras de negócio do acesso a banco de dados. Em modelos como MVP, ações como insert no banco de dados ou mapear objetos java do tipo SQL devem ser feitos em uma classe DAO. 
 
  **UC - Use Case** : Requisito funcional usado em metodologia tradicional
 
