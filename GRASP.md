@@ -13,7 +13,7 @@ Além do padrão Creator nativo da Orientação a Objetos, onde as classes criam
 
 
 
-## 3. Invenção Pura
+## 2. Invenção Pura
 
 O padrão da Invenção Pura é utilizado para atribuir um conjunto de responsabilidades altamente coeso a uma classe artificial que não represente um conceito do domínio do problema, apoiando a alta coesão, baixo acoplamento e reutilização de software. No projeto, o padrão foi aplicado através da criação de várias classes na camada DAO (Data Access Object). As classes desta camada aplicam este padrão pois:
 
