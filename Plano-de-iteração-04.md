@@ -36,7 +36,7 @@ Pesquisar disciplinas
 
 ## 4. Histórias de Usuário
 
-Nesta iteração serão implementados as histórias 
+Nesta iteração serão implementados as histórias:  pesquisar disciplina
 
 ## 5. Critérios de Avaliação
 
