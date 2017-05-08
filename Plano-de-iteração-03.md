@@ -6,7 +6,8 @@
 
 ### 2.1. Atividades da Iteração
 * **Refinamento dos documentos**
-* **consertar bugs**
+* **Consertar bugs**
+* **Implementação do UC06 - US02 (Pesquisar Matéria)**
 
 ## 3. Recursos
 
