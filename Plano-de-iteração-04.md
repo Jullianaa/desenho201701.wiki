@@ -6,7 +6,11 @@
 
 ### 2.1. Atividades da Iteração
 * **Refinamento dos documentos**
+Documento GRASP
+Documento GOF
+Plano de iteração 4
 * **Desenvolvimento das histórias:**  
+Pesquisar disciplinas
 
 ## 3. Recursos
 
@@ -44,4 +48,4 @@ Nesta iteração serão implementados as histórias
 
 ## 6. Planejamento da Próxima Iteração
 
-* Implementar casos de uso: 
+* Aplicar Framework
