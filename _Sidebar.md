@@ -23,6 +23,8 @@
 
 >> [Diagrama de Sequência](https://github.com/Jullianaa/desenho201701/wiki/Diagrama-de-Sequ%C3%AAncia)
 
+>> [Diagrama de Colaboração](https://github.com/Jullianaa/desenho201701/wiki/Diagrama-de-colabora%C3%A7%C3%A3o)
+
 >**Padrão de Projeto**
 >>[GRASP](https://github.com/Jullianaa/desenho201701/wiki/GRASP)
 
