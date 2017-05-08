@@ -24,10 +24,14 @@ Um smartphone com as seguintes especificações:
 
 * Tempo de resposta: Realtime.
 
+![](http://imgur.com/EF73hxp)
+
 #### 2.4. Requisitos de Suportabilidade
 
 * Possibilidade de configuração;
 * Manutenibilidade.
+
+![](http://imgur.com/Po2wUIU)
 
 #### 2.5. Requisitos de Confiabilidade
 
@@ -37,6 +41,8 @@ Um smartphone com as seguintes especificações:
 
 Fatores Humanos: 
 * Design Iterativo.
+
+![](http://imgur.com/9dVxEvz)
 
 #### 2.7. Requisitos de Disponibilidade
 
