@@ -1,7 +1,7 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
 | 31/03/2017 | 1.0 | Criação do documento de Requisitos não-funcionais |  Matheus Costa |
-| 25/04/2016 | 1.1 | NFR Framework adicionado |  Matheus Costa |
+| 25/04/2017 | 1.1 | NFR Framework adicionado |  Matheus Costa |
 
 ### 1. Introdução
 
