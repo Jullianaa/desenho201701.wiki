@@ -41,3 +41,6 @@ Acesse o código completo [aqui](https://github.com/Jullianaa/desenho201701/blob
 
 **US - User Story** : Requisito funcional usado em metodologia ágil, na prática é uma ação que o usuário faria ao usar sua aplicação. Uma história de usuário deve seguir o acrônimo INVEST: I (Independente) - N (Negociável) - V (Valioso) - E (Estimável) - S (Pequeno) - T (testável).
 
+**Diagrama de colaboração** : O Diagrama de Colaboração exibe uma interação, consistindo de um conjunto de objetos e seus relacionamentos, incluindo as mensagens que podem ser trocadas entre eles.
+Exemplo de um Diagrama de Colaboração:
+![](http://imgur.com/2kiN9cx.jpg)
