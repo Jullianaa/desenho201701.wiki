@@ -35,7 +35,7 @@ Nesse sistema haverão dois atores: o estudante e o sistema.
 #### 5.2.1. Diagrama de pacotes 
 ![diagram_pacotes](https://github.com/Jullianaa/desenho201701/blob/master/Imagens/diagrama_de_pacotes.jpeg)
 #### 5.2.2. Diagrama de Classe
-![](http://imgur.com/meXtafp.jpg)
+![](http://imgur.com/VrWMNTU.jpg)
 
 ### 6. Tamanho e Desempenho
 
