@@ -28,6 +28,8 @@
 >**Padrão de Projeto**
 >>[GRASP](https://github.com/Jullianaa/desenho201701/wiki/GRASP)
 
+>>[GoF](https://github.com/Jullianaa/desenho201701/wiki/GoF)
+
 >**Gerenciamento do Projeto**
 >> [Plano da Iteração 1](https://github.com/Jullianaa/desenho201702/wiki/Plano-de-itera%C3%A7%C3%A3o-01)
 
